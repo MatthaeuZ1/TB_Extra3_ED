@@ -1,0 +1,7 @@
+
+# Arquivos objeto
+*.o
+
+# Executaveis
+*.exe
+min_heap
